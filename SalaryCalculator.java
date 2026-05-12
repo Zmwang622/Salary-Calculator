@@ -70,7 +70,7 @@ public class SalaryCalculator {
 		
 		myFrame.setJMenuBar(mBar);
 		
-		myFrame.setTitle("Salary Calculator");
+			myFrame.setTitle("Salary Calculator - Mini Agent Test");
 		
 		clear.addActionListener(new ActionListener()
 		{
